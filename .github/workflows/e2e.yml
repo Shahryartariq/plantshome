@@ -34,7 +34,7 @@ jobs:
           persist-credentials: ${{ github.event_name == 'push' && startsWith(github.ref, 'refs/heads/e2e/') }}
 
       # Java 21: needed by the Firebase emulator, and fine for the Android build.
-      - uses: actions/setup-java@v5
+      - uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: 21
